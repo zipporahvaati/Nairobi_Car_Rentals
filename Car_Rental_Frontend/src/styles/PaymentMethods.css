@@ -1,0 +1,41 @@
+.payment-methods {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.payment-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.payment-btn {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+/* Brand colors */
+.payment-btn.mastercard {
+  background: linear-gradient(45deg, #eb001b, #f79e1b); /* Mastercard red + orange */
+}
+
+.payment-btn.visa {
+  background-color: #1a1f71; /* Visa blue */
+}
+
+.payment-btn.paypal {
+  background-color: #003087; /* Paypal dark blue */
+}
+
+/* Hover effect */
+.payment-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
